@@ -1,0 +1,125 @@
+[
+  {
+    "id": "epoxy-ring-001",
+    "naam": "Ocean Dreams Ring",
+    "categorie": "epoxy-juwelen",
+    "prijs": 45.00,
+    "beschrijving": "Een prachtige epoxy ring met oceaan-achtige kleuren en goudkleurige accenten. Perfect voor elke gelegenheid.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "epoxy-necklace-002",
+    "naam": "Forest Whisper Hanger",
+    "categorie": "epoxy-juwelen",
+    "prijs": 65.00,
+    "beschrijving": "Elegante hanger met groene en bruine tinten die de natuur weerspiegelen. Inclusief zilveren ketting.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "epoxy-earrings-003",
+    "naam": "Sunset Drops",
+    "categorie": "epoxy-juwelen",
+    "prijs": 35.00,
+    "beschrijving": "Druppelvormige oorbellen met warme zonsondergang kleuren. Zilveren ophanging.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "accessory-bag-004",
+    "naam": "Bohemian Sieraden Tas",
+    "categorie": "accessoires",
+    "prijs": 25.00,
+    "beschrijving": "Handgemaakte tas voor je favoriete sieraden. Met verschillende vakken en een elegante sluiting.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "accessory-stand-005",
+    "naam": "Houten Sieraden Standaard",
+    "categorie": "accessoires",
+    "prijs": 40.00,
+    "beschrijving": "Prachtige houten standaard om je sieraden netjes op te bergen. Handgemaakt van duurzaam hout.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "suncatcher-006",
+    "naam": "Rainbow Prism",
+    "categorie": "suncatchers",
+    "prijs": 30.00,
+    "beschrijving": "Betoverende suncatcher die prachtige regenboogkleuren creëert wanneer het zonlicht erdoor valt.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "suncatcher-007",
+    "naam": "Ocean Waves",
+    "categorie": "suncatchers",
+    "prijs": 35.00,
+    "beschrijving": "Grote suncatcher met golvende patronen in blauwe en turquoise tinten. Perfect voor grote ramen.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "epoxy-bracelet-008",
+    "naam": "Moonlight Cuff",
+    "categorie": "epoxy-juwelen",
+    "prijs": 55.00,
+    "beschrijving": "Elegante armband met zilveren en blauwe tinten die doen denken aan maanlicht op water.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "accessory-box-009",
+    "naam": "Vintage Sieraden Doos",
+    "categorie": "accessoires",
+    "prijs": 50.00,
+    "beschrijving": "Antieke stijl sieraden doos met fluwelen binnenkant en verschillende compartimenten.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  },
+  {
+    "id": "suncatcher-010",
+    "naam": "Forest Spirits",
+    "categorie": "suncatchers",
+    "prijs": 28.00,
+    "beschrijving": "Kleine suncatcher met groene en gouden accenten, geïnspireerd door het bos en zijn mysterieuze wezens.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop&crop=center",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop&crop=center"
+    ],
+    "voorraad": 1
+  }
+]
